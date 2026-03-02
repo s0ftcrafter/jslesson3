@@ -22,13 +22,13 @@ console.log("Сумма всех четных чисел:", sum);
 
 var num1 = +prompt("Введите число:");
 var num2 = +prompt("Введите степень:");
-
+var res = 1;
 for (let i = 1; i < num2; i++) {
-    num1 = num1 * num1;
-    alert("ответ: " + num1);
+    res = res * num1;
+    
 }
 
-
+alert("ответ: " + res);
 
 
 
